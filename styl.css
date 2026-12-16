@@ -1,0 +1,22 @@
+  body{
+        background-image: url(obrazky/HK_Background.jpg);
+          background-repeat: no-repeat;
+          background-attachment: scroll ;  
+          background-size: cover;
+        color: white;
+    }
+    #HK_S1,p{
+        text-align: center;
+    }
+    h3{
+        text-decoration: none;
+        text-align: left;
+        color: white;
+          border: 1px groove white;
+          padding: 10px 10px 10px;
+          width: 2%;
+    }
+    article{
+    width: 80%;
+    margin: auto;
+    }
