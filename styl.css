@@ -1,14 +1,17 @@
   body{
         background-image: url(obrazky/HK_Background.jpg);
           background-repeat: no-repeat;
-          background-attachment: scroll ;  
+          background-attachment: fixed ;  
           background-size: cover;
         color: white;
     }
     #HK_S1,p{
         text-align: center;
     }
-    h3{
+    #HK_dej{
+      text-alignr: left;
+    }
+    .dej{
         text-decoration: none;
         text-align: left;
         color: white;
@@ -16,7 +19,41 @@
           padding: 10px 10px 10px;
           width: 2%;
     }
+    .boss{
+       text-decoration: none;
+        text-align: left;
+        color: white;
+          border: 1px groove white;
+          padding: 10px 10px 10px;
+          width: 4%;
+    }
     article{
     width: 80%;
     margin: auto;
     }
+.panel {
+    background: rgba(0, 0, 0, 0.6);
+
+    width: 60%;
+    padding: 40px;
+
+    color: white;
+    text-align: center;
+
+    border-radius: 10px;  
+  }
+  a:link {
+  text-decoration: none;
+}
+
+a:visited {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+a:active {
+  text-decoration: none;
+}
